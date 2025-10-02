@@ -1,0 +1,153 @@
+.contact-container {
+  display: flex;
+  justify-content: center;
+  padding: 60px 0 40px;
+  background: linear-gradient(90deg, #7f00ff, #e100ff);
+  padding-top: 150px;
+}
+.contact-card {
+  background: #e100ff;
+  border-radius: 28px;
+  box-shadow: 0 6px 32px rgba(0, 0, 0, 0.11);
+  padding: 38px 32px 28px 32px;
+  width: 600px;
+  max-width: 95vw;
+  text-align: center;
+}
+.contact-title {
+  color: #fff;
+  font-size: 2.1rem;
+  letter-spacing: 1px;
+  margin-bottom: 16px;
+  font-family: "Cairo", Arial, sans-serif;
+  font-weight: 700;
+}
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+  margin-bottom: 18px;
+}
+.contact-input,
+.contact-textarea {
+  border: 1.5px solid #7f00ff;
+  border-radius: 10px;
+  padding: 10px 14px;
+  font-size: 1.08rem;
+  font-family: "Cairo", Arial, sans-serif;
+  background: #f6f7fb;
+  transition: border 0.2s;
+  outline: none;
+}
+
+.contact-textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+.contact-button {
+  background: linear-gradient(90deg, #7f00ff, #e100ff);
+  background: linear-gradient(90deg, #7f00ff 40%, #e100ff 100%);
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  padding: 12px 0;
+  font-size: 1.14rem;
+  cursor: pointer;
+  font-family: "Cairo", Arial, sans-serif;
+  font-weight: bold;
+  box-shadow: 0 2px 8px #e0455520;
+  transition: background 0.25s;
+}
+.contact-button:hover {
+  background: linear-gradient(70deg, #e100ff 40%, #7f00ff 100%);
+}
+.contact-details {
+  margin-top: 10px;
+  font-size: 0.99rem;
+  color: #333;
+}
+.contact-details a {
+  color: #19dbff;
+  text-decoration: underline;
+}
+@media (max-width: 600px) {
+  .contact-card {
+    padding: 15px 4vw;
+    width: 98vw;
+  }
+  .contact-title {
+    font-size: 1.25rem;
+  }
+}
+/* <---------------------------------------------> */
+
+/* From Uiverse.io by adeladel522 */
+.button {
+  position: relative;
+  transition: all 0.3s ease-in-out;
+  box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.2);
+  padding-block: 0.5rem;
+  padding-inline: 1.25rem;
+  background-color: #7f00ff;
+  border-radius: 9999px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: #ffff;
+  gap: 10px;
+  font-weight: bold;
+  border: 3px solid #ffffff4d;
+  outline: none;
+  overflow: hidden;
+  font-size: 15px;
+}
+
+.icon {
+  width: 24px;
+  height: 24px;
+  transition: all 0.3s ease-in-out;
+}
+
+.button:hover {
+  transform: scale(1.05);
+  border-color: #fff9;
+}
+
+.button:hover .icon {
+  transform: translate(4px);
+}
+
+.button:hover::before {
+  animation: shine 1.5s ease-out infinite;
+}
+
+.button::before {
+  content: "";
+  position: absolute;
+  width: 100px;
+  height: 100%;
+  background-image: linear-gradient(
+    120deg,
+    rgba(255, 255, 255, 0) 30%,
+    rgba(255, 255, 255, 0.8),
+    rgba(255, 255, 255, 0) 70%
+  );
+  top: 0;
+  left: -100px;
+  opacity: 0.6;
+}
+
+@keyframes shine {
+  0% {
+    left: -100px;
+  }
+
+  60% {
+    left: 100%;
+  }
+
+  to {
+    left: 100%;
+  }
+}

@@ -1,0 +1,49 @@
+<section id="portfolio">
+  <div class="container text-center">
+    <h1>portfolio</h1>
+    <div class="items row g-4">
+      @for (item of items; let i = $index ;track $index) {
+      <div class="item p-3 col-md-4">
+        <div class="inner" (click)="openLightBox(i)">
+          <img class="w-100" [src]="item" alt="item" />
+          <div class="layer d-flex justify-content-center align-items-center">
+            <div class="title">
+              <h2>Click Me</h2>
+            </div>
+          </div>
+        </div>
+      </div>
+      }
+    </div>
+  </div>
+</section>
+
+<!-- Lightbox -->
+<div
+  class="light-container"
+  *ngIf="lightBoxVisible"
+  (click)="onOutsideClick($event)"
+  (window:keyup)="onKeyUp($event)"
+>
+  <div
+    class="light-box box"
+    [ngStyle]="{ 'background-image': 'url(' + items[currentIndex] + ')' }"
+    (click)="$event.stopPropagation()"
+  >
+    <i
+      class="fa-solid fa-circle-chevron-left"
+      id="prev"
+      (click)="prevImage()"
+    ></i>
+    <i
+      class="fa-solid fa-circle-xmark"
+      id="close"
+      (click)="closeLightBox()"
+    ></i>
+    <i
+      class="fa-solid fa-circle-chevron-right"
+      id="next"
+      (click)="nextImage()"
+    ></i>
+  </div>
+</div>

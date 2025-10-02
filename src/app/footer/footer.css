@@ -1,0 +1,36 @@
+.footer-container {
+  background: linear-gradient(90deg, #7f00ff, #e100ff);
+  padding: 20px 0;
+}
+.footer-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  color: #fff;
+  font-family: "Cairo", Arial, sans-serif;
+  font-size: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 24px;
+}
+.footer-socials a {
+  color: #fff;
+  margin-left: 15px;
+  font-size: 1.2rem;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+.footer-socials a:hover {
+  color: cyan;
+}
+@media (max-width: 600px) {
+  .footer-content {
+    flex-direction: column;
+    gap: 12px;
+    font-size: 0.9rem;
+  }
+  .footer-socials a {
+    margin-left: 10px;
+    font-size: 1.1rem;
+  }
+}

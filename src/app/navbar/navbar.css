@@ -1,0 +1,19 @@
+nav {
+  background: linear-gradient(#e100ff);
+}
+
+.navbar-brand {
+  color: #fff;
+  font-size: 30px;
+  font-weight: 600;
+}
+
+li a {
+  color: #fff;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.active {
+  color: cyan !important;
+}

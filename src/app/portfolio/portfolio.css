@@ -1,0 +1,65 @@
+#portfolio {
+  padding-top: 150px;
+  background: linear-gradient(90deg, #7f00ff, #e100ff);
+}
+h1 {
+  margin-bottom: 10px;
+  color: #fff;
+}
+
+.inner {
+  position: relative;
+  cursor: pointer;
+}
+
+.inner .layer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.7);
+  opacity: 0;
+  transition: opacity 0.5s;
+}
+
+.inner:hover .layer {
+  opacity: 1;
+}
+.inner .layer .title {
+  color: #fff;
+}
+
+.light-container {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0 0 0 / 0.7);
+  z-index: 99;
+  display: grid;
+  place-items: center;
+}
+
+.light-container .light-box {
+  width: 50%;
+  height: 50%;
+  background-image: url(/images/prot/img1.jpg);
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+}
+
+.light-container .light-box i {
+  cursor: pointer;
+  font-size: 25px;
+  color: #09c;
+  margin: 15px;
+}
+
+.light-container .light-box #close {
+  position: absolute;
+  top: 0;
+  right: 0;
+}
